@@ -1,0 +1,5 @@
+# Copy to key.properties (ignored by git) when building a signed release APK.
+storePassword=your-keystore-password
+keyPassword=your-key-password
+keyAlias=your-key-alias
+storeFile=/path/to/your-release-keystore.jks

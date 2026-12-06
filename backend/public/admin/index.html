@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>工单广场 · 数据管理</title>
+  <link rel="stylesheet" href="/admin-console/styles.css">
+  <link rel="stylesheet" href="/admin-console/management.css">
+</head>
+<body>
+  <main id="loginView" class="login-shell">
+    <section class="login-panel">
+      <div class="brand-mark">工</div>
+      <p class="eyebrow">CAMPUS REPAIR</p>
+      <h1>数据管理控制台</h1>
+      <p class="muted">查看工单、人员、位置、耗材与过程数据</p>
+      <form id="loginForm" class="stack">
+        <label>管理员账号<input name="username" value="admin" autocomplete="username" required></label>
+        <label>密码<input name="password" type="password" autocomplete="current-password" required></label>
+        <button class="primary" type="submit">进入控制台</button>
+      </form>
+      <p id="loginError" class="error-text"></p>
+    </section>
+  </main>
+
+  <main id="appView" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark small">工</span><span>工单广场<br><small>数据管理</small></span></div>
+      <nav id="tableNav"></nav>
+      <button id="logoutBtn" class="ghost sidebar-footer">退出登录</button>
+    </aside>
+    <section class="content">
+      <header class="topbar">
+        <div><p class="eyebrow">ADMIN CONSOLE</p><h2 id="pageTitle">数据总览</h2></div>
+        <div class="top-actions"><span id="sessionName" class="user-chip">管理员</span><button id="refreshBtn" class="icon-btn" title="刷新数据">↻</button></div>
+      </header>
+      <section id="overview" class="overview-grid"></section>
+      <section class="toolbar">
+        <div class="table-label"><span class="dot"></span><span id="tableLabel">选择数据表</span></div>
+        <label class="search"><span>⌕</span><input id="searchInput" placeholder="搜索当前数据表"></label>
+        <button id="searchBtn" class="secondary">搜索</button>
+        <button id="exportBtn" class="secondary">导出 JSON</button>
+        <button id="createBtn" class="primary" type="button">新增记录</button>
+      </section>
+      <section class="table-card">
+        <div id="tableMeta" class="table-meta"></div>
+        <div class="table-wrap"><table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div>
+        <div class="pagination"><button id="prevBtn" class="secondary">上一页</button><span id="pageInfo"></span><button id="nextBtn" class="secondary">下一页</button></div>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="editDialog"><form id="editForm"><div class="dialog-head"><div><p class="eyebrow">RECORD EDITOR</p><h3 id="dialogTitle">编辑记录</h3></div><button type="button" class="icon-btn close-dialog" title="关闭">×</button></div><div id="editFields" class="edit-fields"></div><p id="editError" class="error-text"></p><div class="dialog-actions"><button type="button" class="secondary close-dialog">取消</button><button id="saveBtn" type="submit" class="primary">保存</button></div></form></dialog>
+  <script src="/admin-console/app.js"></script>
+</body>
+</html>

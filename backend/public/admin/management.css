@@ -1,0 +1,14 @@
+select {
+  width: 100%;
+  border: 1px solid #d5ddea;
+  border-radius: 8px;
+  padding: 12px 13px;
+  font: inherit;
+  color: #172033;
+  background: #fff;
+}
+select:focus { outline: 3px solid #2463eb22; border-color: #2463eb; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+dialog { max-height: calc(100vh - 30px); overflow: auto; }
+.delete-row { color: #a72d3e; background: #fff0f1; }
+@media (max-width: 900px) { .sidebar-footer { display: block; margin-top: 0; } }

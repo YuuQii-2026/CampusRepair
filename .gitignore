@@ -1,0 +1,53 @@
+# Secrets & local configs
+.env
+.env.*
+!.env.example
+!backend-java/ruoyi-ui/.env.development
+!backend-java/ruoyi-ui/.env.production
+!backend-java/ruoyi-ui/.env.staging
+**/key.properties
+**/local.properties
+*.jks
+*.keystore
+*.pem
+*.key
+
+# Runtime databases, uploads, logs & backups
+backend/data/
+backend/uploads/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.log
+*.bak
+*.zip
+*.tar.gz
+release/
+
+# Java / Maven / Node / Vite / Flutter build outputs
+**/target/
+**/node_modules/
+**/dist/
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/android/.gradle/
+app/android/build/
+app/android/.kotlin/
+app/windows/flutter/ephemeral/
+*.apk
+*.aab
+*.jar
+*.war
+
+# OS, IDE & local assistant dirs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+.gemini/
+.codex/
+.claude/
